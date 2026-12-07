@@ -1,0 +1,169 @@
+body {
+  background-color: #f4f7f6;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.nav-bar {
+  background: linear-gradient(90deg, #2c3e50, #4ca1af);
+  height: 70px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-display {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.product-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.product-image img:hover {
+  transform: scale(1.02);
+}
+
+.product-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.product-info h1 {
+  font-size: 42px;
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.product-info p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 30px;
+  border: 1px solid #eee;
+}
+
+.review-form h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.review-form label {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.review-form input, 
+.review-form textarea, 
+.review-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.review-form textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.button {
+  margin-top: 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 200px;
+}
+
+.button:hover {
+  background-color: #2980b9;
+}
+
+.review-container {
+  margin-top: 40px;
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.review-container h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.review-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.review-container li {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  border-left: 4px solid #3498db;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.review-container strong {
+  color: #2c3e50;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+  margin-left: 15px;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
